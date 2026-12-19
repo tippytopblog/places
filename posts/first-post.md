@@ -1,9 +1,9 @@
 ---
-title: "My First Blog Post"
-slug: "my-first-post"
-date: "2026-10-27"
-cover: "https://images.unsplash.com/photo-1499750310107-5fef28a66643"
-excerpt: "Welcome to my blog! This is a sample post to test the Carrd Blog template."
+title: "Little Black Horse PEI"
+slug: "black-horse-pei"
+date: "2026-07-03"
+cover: "[https://images.unsplash.com/photo-1499750310107-5fef28a66643](https://imglink.cc/cdn/BXHkcej6uX.jpg)"
+excerpt: "A little black horse statue, complete with horse butthole."
 ---
 
 ## Welcome to My Blog
