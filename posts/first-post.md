@@ -2,7 +2,7 @@
 title: "Little Black Horse PEI"
 slug: "black-horse-pei"
 date: "2026-07-03"
-cover: "https://imglink.cc/cdn/BXHkcej6uX.jpg"
+cover: "[black horse butthole](https://imglink.cc/cdn/BXHkcej6uX.jpg)"
 excerpt: "A little black horse statue, complete with horse butthole."
 ---
 
